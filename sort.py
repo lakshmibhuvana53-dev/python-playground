@@ -30,4 +30,4 @@ def second_largest(numbers):
     return second
 
 
-print(second_largest([7,7, 7]))   # expect 7
+print(second_largest([4, 9, 2, 7]))   # expect 7

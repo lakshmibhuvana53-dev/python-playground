@@ -3,12 +3,11 @@ def count_words(sentence):
 
     for word in sentence.lower().split():
         if word in counts:
-            if word.isalnum():  # Check if the word is alphanumeric
-                counts[word] += 1
+           counts[word] += 1
         else:
             counts[word] = 1
 
     return counts
 
 
-print(count_words("hello hello"))   # expect {'hello': 2}
+print(count_words("hello , hello"))   # expect {'hello': 2}
