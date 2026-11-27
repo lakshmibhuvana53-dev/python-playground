@@ -9,7 +9,7 @@ def is_valid_password(password):
     for char in password:
         if char.isdigit():
             has_digit = True
-        if  not char.isupper():
+        if char.isupper():
             has_upper = True
         if not char.isalnum():
             has_special = True
